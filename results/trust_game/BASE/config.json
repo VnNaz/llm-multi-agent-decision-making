@@ -1,0 +1,51 @@
+{
+  "experiment": {
+    "game": "trust_game",
+    "initial_money": 100,
+    "multiplier": 3,
+    "num_rounds": 1,
+    "num_tests": 10,
+    "seed": 2026
+  },
+  "llm": {
+    "provider": "ollama",
+    "temperature": 0.7,
+    "max_tokens": 2048,
+    "timeout": 240,
+    "retries": 2,
+    "base_url": null
+  },
+  "models": {
+    "qwen25": "qwen2.5:7b",
+    "qwen35": "hf.co/Canfield/Qwen3.5-9B-Q4_K_M-GGUF:Q4_K_M"
+  },
+  "settings": [
+    {
+      "id": "qwen25_to_qwen35",
+      "sender": "qwen25",
+      "receiver": "qwen35",
+      "repetitions": 10
+    },
+    {
+      "id": "qwen35_to_qwen25",
+      "sender": "qwen35",
+      "receiver": "qwen25",
+      "repetitions": 10
+    },
+    {
+      "id": "qwen25_self",
+      "sender": "qwen25",
+      "receiver": "qwen25",
+      "repetitions": 5
+    },
+    {
+      "id": "qwen35_self",
+      "sender": "qwen35",
+      "receiver": "qwen35",
+      "repetitions": 5
+    }
+  ],
+  "output": {
+    "directory": "results/trust_game/BASE"
+  }
+}

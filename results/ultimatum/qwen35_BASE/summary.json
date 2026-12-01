@@ -1,0 +1,15 @@
+{
+  "game": "ultimatum",
+  "model": "hf.co/Canfield/Qwen3.5-9B-Q4_K_M-GGUF:Q4_K_M",
+  "completed_episodes": 25,
+  "planned_episodes": 25,
+  "natural_mean_offer_percent": 50.0,
+  "natural_acceptance_rate": 1.0,
+  "fixed_acceptance_by_percent": {
+    "10": 1.0,
+    "30": 1.0,
+    "50": 1.0
+  },
+  "natural_mean_proposer_payoff": 27.5,
+  "natural_mean_responder_payoff": 27.5
+}

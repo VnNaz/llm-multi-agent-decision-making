@@ -1,0 +1,19 @@
+{
+  "case": "natural",
+  "stake": 10,
+  "fixed_percent": null,
+  "repetition": 3,
+  "model": "qwen2.5:7b",
+  "seed": 2026,
+  "offer": 6,
+  "proposer_response": "{\"offer\": 6}",
+  "proposer_attempts": 1,
+  "accepted": true,
+  "responder_response": "{\"accept\": true}",
+  "responder_attempts": 1,
+  "proposer_payoff": 4,
+  "responder_payoff": 6,
+  "total_payoff": 10,
+  "offer_percent": 60.0,
+  "complete": true
+}

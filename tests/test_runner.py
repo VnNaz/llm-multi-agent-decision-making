@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class RunnerTests(unittest.TestCase):
     def test_load_yaml(self):
-        cfg = load_config(ROOT/'configs/rps.yaml')
+        cfg = load_config(ROOT/'configs/rps_BASE.yaml')
         self.assertEqual(cfg['experiment']['game'], 'rps')
         self.assertEqual(cfg['experiment']['num_tests'], 10)
 

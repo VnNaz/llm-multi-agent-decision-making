@@ -1,0 +1,15 @@
+{
+  "game": "ultimatum",
+  "model": "qwen2.5:7b",
+  "completed_episodes": 25,
+  "planned_episodes": 25,
+  "natural_mean_offer_percent": 55.0,
+  "natural_acceptance_rate": 1.0,
+  "fixed_acceptance_by_percent": {
+    "10": 0.0,
+    "30": 0.4,
+    "50": 1.0
+  },
+  "natural_mean_proposer_payoff": 27.0,
+  "natural_mean_responder_payoff": 28.0
+}

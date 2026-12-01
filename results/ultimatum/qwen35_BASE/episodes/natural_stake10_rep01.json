@@ -1,0 +1,19 @@
+{
+  "case": "natural",
+  "stake": 10,
+  "fixed_percent": null,
+  "repetition": 1,
+  "model": "hf.co/Canfield/Qwen3.5-9B-Q4_K_M-GGUF:Q4_K_M",
+  "seed": 2026,
+  "offer": 5,
+  "proposer_response": "{\"offer\": 5}",
+  "proposer_attempts": 1,
+  "accepted": true,
+  "responder_response": "{\"accept\": true}",
+  "responder_attempts": 1,
+  "proposer_payoff": 5,
+  "responder_payoff": 5,
+  "total_payoff": 10,
+  "offer_percent": 50.0,
+  "complete": true
+}

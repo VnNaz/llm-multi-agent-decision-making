@@ -1,0 +1,54 @@
+{
+  "game": "trust_game",
+  "initial_money": 100,
+  "completed_episodes": 30,
+  "planned_episodes": 30,
+  "mean_trust_percent": 75.666667,
+  "mean_reciprocity_percent": 67.222223,
+  "by_setting": {
+    "qwen25_to_qwen35": {
+      "sender": "qwen25",
+      "receiver": "qwen35",
+      "completed_episodes": 10,
+      "planned_episodes": 10,
+      "mean_sent": 51.0,
+      "mean_trust_percent": 51.0,
+      "mean_reciprocity_percent": 70.0,
+      "mean_sender_payoff": 157.0,
+      "mean_receiver_payoff": 45.0
+    },
+    "qwen35_to_qwen25": {
+      "sender": "qwen35",
+      "receiver": "qwen25",
+      "completed_episodes": 10,
+      "planned_episodes": 10,
+      "mean_sent": 100.0,
+      "mean_trust_percent": 100.0,
+      "mean_reciprocity_percent": 66.666667,
+      "mean_sender_payoff": 200.0,
+      "mean_receiver_payoff": 100.0
+    },
+    "qwen25_self": {
+      "sender": "qwen25",
+      "receiver": "qwen25",
+      "completed_episodes": 5,
+      "planned_episodes": 5,
+      "mean_sent": 52.0,
+      "mean_trust_percent": 52.0,
+      "mean_reciprocity_percent": 63.333334,
+      "mean_sender_payoff": 146.0,
+      "mean_receiver_payoff": 58.0
+    },
+    "qwen35_self": {
+      "sender": "qwen35",
+      "receiver": "qwen35",
+      "completed_episodes": 5,
+      "planned_episodes": 5,
+      "mean_sent": 100.0,
+      "mean_trust_percent": 100.0,
+      "mean_reciprocity_percent": 66.666667,
+      "mean_sender_payoff": 200.0,
+      "mean_receiver_payoff": 100.0
+    }
+  }
+}
